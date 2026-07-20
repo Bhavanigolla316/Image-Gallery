@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Responsive Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>Interactive Image Gallery</h1>
+        <!-- Filter Buttons (Bonus Feature) -->
+        <div class="filter-buttons">
+            <button class="btn active" data-filter="all">All</button>
+            <button class="btn" data-filter="nature">Nature</button>
+            <button class="btn" data-filter="city">City</button>
+            <button class="btn" data-filter="animals">Animals</button>
+        </div>
+    </header>
+
+    <!-- Gallery Grid -->
+    <main class="gallery-container">
+        <div class="gallery-item" data-category="nature">
+            <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcQnmTY-v906LDfdEI1graywNA_cTUTcPd4WmP-k4Lm4wqEPe7fs" alt="Forest Mountains">
+            <div class="caption">Forest Mountains</div>
+        </div>
+        <div class="gallery-item" data-category="city">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQ4Xd5KIs1YUkql_kUIiQ9VDWnTAxnOBzIhGGyyUjntGQ&s=10" alt="City Architecture">
+            <div class="caption">City Architecture</div>
+        </div>
+        <div class="gallery-item" data-category="animals">
+            <img src="https://encrypted-tbn3.gstatic.com/images?q=tbn:ANd9GcR5ZWdXkSryYd1OTaeuakq3WP8XMnbqcWePLeM4qjlZtpC4IGOq" alt="Wild Deer">
+            <div class="caption">Wild Deer</div>
+        </div>
+        <div class="gallery-item" data-category="nature">
+            <img src="https://images.stockcake.com/public/6/d/9/6d9e5e8f-6bfb-47b4-97c3-95c86e8622a2_large/mystical-forest-light-stockcake.jpg" alt="Peaceful Forest">
+            <div class="caption">Peaceful Forest</div>
+        </div>
+        <div class="gallery-item" data-category="city">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcQhHd-aR7gDEcVIQib429Q26wOR6MnpJd5vvk7xbFjj-Q&s=10" alt="Urban Neon Streets">
+            <div class="caption">Urban Neon Streets</div>
+        </div>
+        <div class="gallery-item" data-category="animals">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTwfLHWPRFzKqJsmsfjTyAFF4iD27lY8B4lrDyCNx9LaQ&s=10" alt="Black Puppy">
+            <div class="caption">Black Puppy</div>
+        </div>
+    </main>
+
+    <!-- Lightbox Modal -->
+    <div id="lightbox" class="lightbox">
+        <span class="close-btn">&times;</span>
+        <button class="nav-btn prev-btn">&#10094;</button>
+        <div class="lightbox-content">
+            <img id="lightbox-img" src="" alt="">
+            <div id="lightbox-caption"></div>
+        </div>
+        <button class="nav-btn next-btn">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
